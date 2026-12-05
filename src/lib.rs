@@ -352,7 +352,7 @@ impl MemoryEditor {
 
                         if frame_data.should_subtle_highlight(memory_address, options.data_preview.selected_data_format)
                         {
-                            text = text.background_color(ui.style().visuals.code_bg_color);
+                            text = text.background_color(ui.style().visuals.code.bg_color);
                         }
 
                         let response = Label::new(text).sense(Sense::click()).ui(ui);
@@ -412,7 +412,7 @@ impl MemoryEditor {
                     if self.frame_data.should_highlight(memory_address) {
                         text = text
                             .color(self.options.highlight_text_colour)
-                            .background_color(ui.style().visuals.code_bg_color);
+                            .background_color(ui.style().visuals.code.bg_color);
                     }
 
                     ui.label(text);
